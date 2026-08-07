@@ -50,7 +50,7 @@
     position:relative;
     z-index:1;
     width:100%;
-    max-width:380px;
+    max-width:420px;
     display:flex;
     flex-direction:column;
     align-items:center;
@@ -58,30 +58,41 @@
 
   .card{
     width:100%;
-    background:linear-gradient(160deg, #17152A 0%, #0D0C16 100%);
-    border-radius:20px;
-    overflow:hidden;
+    background:
+      linear-gradient(160deg, rgba(23,21,42,0.93) 0%, rgba(13,12,22,0.96) 100%),
+      url('pattern-bg.jpg');
+    background-size:cover, 340px 340px;
+    background-position:center, center;
+    background-blend-mode:normal, screen;
+    clip-path:polygon(
+      22% 0%, 78% 0%,
+      100% 22%, 100% 78%,
+      78% 100%, 22% 100%,
+      0% 78%, 0% 22%
+    );
+    position:relative;
     border:1px solid rgba(255,255,255,0.08);
-    box-shadow:
-      0 0 0 1px rgba(255,60,172,0.25),
-      0 0 40px -4px rgba(255,60,172,0.45),
-      0 0 70px -10px rgba(79,227,240,0.3),
-      0 24px 48px -16px rgba(0,0,0,0.6);
+    filter:
+      drop-shadow(0 0 25px rgba(255,60,172,0.85))
+      drop-shadow(0 0 55px rgba(255,60,172,0.6))
+      drop-shadow(0 0 90px rgba(79,227,240,0.55))
+      drop-shadow(0 0 140px rgba(139,92,246,0.45))
+      drop-shadow(0 30px 60px rgba(0,0,0,0.75));
   }
 
   .header{
     position:relative;
-    padding:36px 20px 20px;
+    padding:58px 36px 30px;
     text-align:center;
     overflow:hidden;
   }
 
   .diamond{
     position:absolute;
-    top:14px;
+    top:16px;
     left:50%;
-    width:130px;
-    height:130px;
+    width:160px;
+    height:160px;
     transform:translateX(-50%) rotate(45deg);
     border:1px solid rgba(79,227,240,0.55);
     box-shadow:0 0 14px rgba(79,227,240,0.35);
@@ -93,9 +104,9 @@
     position:relative;
     z-index:1;
     font-family:'Bungee', sans-serif;
-    font-size:32px;
-    line-height:1;
-    letter-spacing:0.01em;
+    font-size:50px;
+    line-height:0.95;
+    letter-spacing:-0.02em;
     background:linear-gradient(180deg, #CFF3FF 0%, #FFFFFF 22%, #FFE39A 48%, #FF9F5A 72%, #FF3CAC 100%);
     -webkit-background-clip:text;
     background-clip:text;
@@ -112,7 +123,7 @@
     position:relative;
     z-index:1;
     font-family:'Permanent Marker', cursive;
-    font-size:18px;
+    font-size:24px;
     color:var(--pink);
     margin-top:2px;
     text-shadow:0 0 10px rgba(255,60,172,0.7), 2px 2px 0 rgba(0,0,0,0.5);
@@ -124,7 +135,7 @@
     z-index:1;
     margin-top:14px;
     font-family:'Press Start 2P', monospace;
-    font-size:8px;
+    font-size:9px;
     letter-spacing:0.1em;
     color:var(--cyan);
     text-shadow:0 0 8px rgba(79,227,240,0.7);
@@ -137,7 +148,7 @@
   }
 
   .content{
-    padding:24px 26px 26px;
+    padding:26px 38px 46px;
   }
 
   .name-row{
@@ -148,8 +159,8 @@
   }
 
   .photo-frame{
-    width:74px;
-    height:74px;
+    width:84px;
+    height:84px;
     border-radius:10px;
     overflow:hidden;
     flex-shrink:0;
@@ -166,7 +177,7 @@
   .name{
     font-family:'Rajdhani', sans-serif;
     font-weight:700;
-    font-size:22px;
+    font-size:30px;
     color:var(--white);
     line-height:1.15;
     text-shadow:0 0 10px rgba(255,255,255,0.25);
@@ -176,7 +187,7 @@
     display:inline-block;
     margin-top:4px;
     font-family:'Press Start 2P', monospace;
-    font-size:8px;
+    font-size:9px;
     letter-spacing:0.08em;
     color:var(--orange);
     text-shadow:0 0 8px rgba(255,138,61,0.6);
@@ -208,12 +219,12 @@
   .row:nth-of-type(3) .icon{ box-shadow:0 0 10px rgba(255,138,61,0.5); }
   .row .icon svg{ width:16px; height:16px; }
   .row .text .main{
-    font-size:15px;
+    font-size:17px;
     font-weight:600;
   }
   .row .text .sub{
     font-family:'Press Start 2P', monospace;
-    font-size:7px;
+    font-size:8px;
     letter-spacing:0.06em;
     color:var(--grey);
     margin-top:3px;
@@ -232,8 +243,8 @@
     border:none;
     border-radius:100px;
     font-family:'Bungee', sans-serif;
-    font-size:12px;
-    letter-spacing:0.03em;
+    font-size:14px;
+    letter-spacing:0.02em;
     text-transform:uppercase;
     text-decoration:none;
     cursor:pointer;
