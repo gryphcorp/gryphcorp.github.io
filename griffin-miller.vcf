@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Miller;Griffin;;;
+FN:Griffin Miller
+ORG:GRYPHCORP LLC
+TITLE:President
+TEL;TYPE=WORK,VOICE:727-433-3449
+EMAIL;TYPE=WORK:griffin@gryphcorp.com
+URL:https://gryphcorp.github.io/
+END:VCARD
